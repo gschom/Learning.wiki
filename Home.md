@@ -1,2 +1,2 @@
 Welcome to the Learning wiki!
-![](/test.png)
+![](https://github.com/gschom/Learning/blob/master/Untitled%20Diagram%20(1).png)
